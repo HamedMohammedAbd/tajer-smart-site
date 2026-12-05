@@ -402,6 +402,9 @@ function Footer() {
               </a>
             ))}
           </nav>
+          <a href={asset('privacy.html')} className="font-bold hover:text-brand-600">
+            سياسة الخصوصية
+          </a>
           {site.contactEmail && (
             <a href={`mailto:${site.contactEmail}`} className="hover:text-brand-600" dir="ltr">
               {site.contactEmail}
