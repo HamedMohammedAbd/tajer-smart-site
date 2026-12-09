@@ -19,7 +19,7 @@ export const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 export const site = {
   nameAr: 'تاجر سمارت',
   nameEn: 'Tajer Smart',
-  version: '1.0.0',
+  version: '1.1.0',
   minAndroid: '7.0',
   downloads: {
     android64: { url: apkUrl('tajer-smart-arm64.apk'), size: '41 MB' },
